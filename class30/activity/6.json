@@ -1,0 +1,145 @@
+{
+        "chatsdata": [
+                {
+                        "profilephoto": "dp1.jfif",
+                        "name": "zarnab",
+                        "recentmsg": "hi , how are you .",
+                        "lasttime": "9:12"
+                },
+                {
+                        "profilephoto": "dp2.jfif",
+                        "name": "sana",
+                        "recentmsg": "hi , how are you .",
+                        "lasttime": "yesterday"
+                },
+                {
+                        "profilephoto": "dp3.jfif",
+                        "name": "mehwish",
+                        "recentmsg": "hi , how are you .",
+                        "lasttime": "10:00"
+                },
+                {
+                        "profilephoto": "dp4.jfif",
+                        "name": "sehrish",
+                        "recentmsg": "hi , how are you .",
+                        "lasttime": "yesterday"
+                },
+                {
+                        "profilephoto": "dp5.jfif",
+                        "name": "hadia",
+                        "recentmsg": "hi , how are you .",
+                        "lasttime": "12:02"
+                },
+                {
+                        "profilephoto": "dp6.jfif",
+                        "name": "Mama",
+                        "recentmsg": "hi , how are you .",
+                        "lasttime": "03:33"
+                }
+                ,
+                {
+                        "profilephoto": "dp3.jfif",
+                        "name": "Mama",
+                        "recentmsg": "hi , how are you .",
+                        "lasttime": "03:33"
+                }
+               
+                
+        ],
+        "statusdata": [
+                {
+                        "sphoto": "dp1.jfif",
+                        "dp": "dp2.jfif",
+                        "stn": "zarnab"
+                },
+                {
+                        "sphoto": "dp2.jfif",
+                        "dp": "dp6.jfif",
+                        "stn": "sana"
+                },
+                {
+                        "sphoto": "dp3.jfif",
+                        "dp": "dp2.jfif",
+                        "stn": "Api Maliha"
+                },
+                {
+                        "sphoto": "dp4.jfif",
+                        "dp": "dp1.jfif",
+                        "stn": "sana jed"
+                }
+                
+        ],
+        "updatesdata": [
+                
+                {
+                        "uprofilephoto": "ary.jfif",
+                        "uname": " ARY News",
+                        "urecentmsg": "hi , nice to meet you .",
+                        "ulasttime": "2:44"
+                },
+                 {
+                        "uprofilephoto": "geo news.jfif",
+                        "uname": " ARY News",
+                        "urecentmsg": "hi , nice to meet you .",
+                        "ulasttime": "2:44"
+                },
+                {
+                        "uprofilephoto": "man.jfif",
+                        "uname": "Mohsin Zahir",
+                        "urecentmsg": "hi , nice to meet you .",
+                        "ulasttime": "5:32"
+                },
+                {
+                        "uprofilephoto": "tea.jfif",
+                        "uname": "chai or yadain ",
+                        "urecentmsg": "hi , nice to meet you .",
+                        "ulasttime": "yesterday"
+                }
+        ],
+        "callsdata": 
+        [
+               
+                   {
+                        "cprofilephoto": "dp2.jfif",
+                        "cname": "Maleeha Api",
+                        "crecicon": "down-left.png",
+                        "crecmsg": "Today, 9:20 pm",
+                        "callic": "phone-call.png"
+                },
+                 {
+                        "cprofilephoto": "dp2.jfif",
+                        "cname": "Maleeha Api",
+                        "crecicon": "down-left.png",
+                        "crecmsg": "Today, 9:20 pm",
+                        "callic": "phone-call.png"
+                },
+                   {
+                        "cprofilephoto": "dp3.jfif",
+                        "cname": "Sana",
+                        "crecicon": "down-left.png",
+                        "crecmsg": "yesterday, 11:20 am",
+                        "callic": "phone-call.png"
+                },
+                   {
+                        "cprofilephoto": "dp4.jfif",
+                        "cname": "Benish Academy",
+                        "crecicon": "down-left.png",
+                        "crecmsg": "Today, 6:20 pm",
+                        "callic": "phone-call.png"
+                },
+                   {
+                        "cprofilephoto": "dp6.jfif",
+                        "cname": "Alia",
+                        "crecicon": "down-left.png",
+                        "crecmsg": "Today, 3:20 am",
+                        "callic": "phone-call.png"
+                },
+                   {
+                        "cprofilephoto": "dp3.jfif",
+                        "cname": "sadia",
+                        "crecicon": "down-left.png",
+                        "crecmsg": "Today, 3:20 am",
+                        "callic": "phone-call.png"
+                }
+        ]
+}
