@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+Source - https://stackoverflow.com/q/51409650
+Posted by kkasbarian
+Retrieved 2026-04-09, License - CC BY-SA 4.0
+-->
+
+<div id="images-container" ondrop="drop(event)" ondragover="allowDrop(event)">
+
+      <div class="resize" style="background: url('images/photo-1.jpg') center no-repeat; background-size: cover; background-position: center center;" id="drag1" draggable="true" ondragstart="drag(event)">
+      </div>
+      <div class="resize" style="background: url('images/photo-2.jpg') center no-repeat; background-size: cover; background-position: center center;" id="drag2" draggable="true" ondragstart="drag(event)">
+      </div>
+      <div class="resize" style="background: url('images/photo-3.jpg') center no-repeat; background-size: cover; background-position: center center;" id="drag3" draggable="true" ondragstart="drag(event)">
+      </div>
+      <div class="resize" style="background: url('images/photo-4.jpg') center no-repeat; background-size: cover; background-position: center center;" id="drag4" draggable="true" ondragstart="drag(event)">
+      </div>
+
+ </div>
+
+ <div id="gallery" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+ <script src="2.js"></script>
+</body>
+</html>
