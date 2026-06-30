@@ -1,0 +1,596 @@
+{
+    "cardsdetails": [
+        {
+            "id": "1",
+            "img": "alfredopasta.jpg",
+            "title": "Alfredo Pasta",
+            "link": "https://www.youtube.com/embed/dhck0HnYQ8g?si=RgJUQDKq9M0OtnH4",
+            "ingredients": [
+                "250g Fettuccine pasta",
+                "2 tbsp Butter & 1 tsp Garlic",
+                "1 cup Heavy cream",
+                "1/2 cup Parmesan cheese",
+                "Salt & Black pepper (as needed)"
+            ],
+            "instructions": "1. Boil fettuccine pasta in salted water until tender, then drain it. 2. In a large pan, 3. Whisk in heavy cream and simmer, then stir in parmesan cheese until the sauce is thick and smooth. 4. Toss the cooked pasta into the creamy sauce, season with salt and pepper, and garnish with parsley."
+        },
+        {
+            "id": "2",
+            "img": "beefburger.jpg",
+            "title": "Beef Burger",
+            "link": "https://www.youtube.com/embed/PQFxh-UDm9A?si=GHmZQ-MyQikvTq2C",
+            "ingredients": [
+                "4 Burger Buns",
+                "4 Cheese slices",
+                "Tomato & Onion slices",
+                "Lettuce leaves",
+                "Burger Sauce"
+            ],
+            "instructions": "1. Shape beef into patties and season with salt and pepper. 2. Grill or pan-fry patties for 3-4 minutes each side. 3. Melt cheese on top of patties in the last minute. 4. Toast the buns with butter until golden. 5. Assemble with sauce, lettuce, tomato, and the patty."
+        },
+        {
+            "id": "3",
+            "img": "chickentikkah.jfif",
+            "title": "Chicken Tikka",
+            "ingredients": [
+                "500g Boneless Chicken (cut into cubes)",
+                "1/2 cup Thick Yogurt",
+                "2 tbsp Lemon Juice",
+                "1 tbsp Ginger-Garlic Paste",
+                "1 tsp Turmeric & 1 tsp Garam Masala",
+                "1 tsp Cumin Powder"
+            ],
+            "instructions": "1. In a large bowl, whisk together yogurt, lemon juice, ginger-garlic paste, and all the dry spices to make a marinade. 2. Add the chicken cubes to the marinade and mix well until every piece is coated; let it rest for at least 2 hours (or overnight). 3. Thread the marinated chicken pieces onto skewers. 4. Grill the chicken on a medium-high heat pan or charcoal grill for 10-12 minutes, turning occasionally. ",
+            "link": "https://www.youtube.com/embed/5EAgEwjHaSk?si=kriuFs-iouwACs8N"
+        },
+        {
+            "id": "4",
+            "img": "donuts.jfif",
+            "title": "Donuts",
+            "ingredients": [
+                "2 cups All-purpose flour",
+                "1/2 cup Warm milk",
+                "1/4 cup Sugar",
+                "2 tbsp Melted butter",
+                "1 tsp Yeast"
+            ],
+            "instructions": "1. Mix warm milk, sugar, and yeast, then let it sit for 5 minutes. 2. Add flour and melted butter to form a soft dough. 3. Shape the dough into rings and let them rise for 30 minutes. 4. Deep fry in medium heat oil until golden brown on both sides. 5. Dip in sugar glaze or melted chocolate once cooled.",
+            "link": "https://www.youtube.com/embed/QkFZ4TvWVI0?si=GZ70vrR8WmrJN90c"
+        },
+        {
+            "id": "6",
+            "img": "frutsalid.jfif",
+            "title": "Fruit Saled",
+            "ingredients": [
+                "2 cups Mixed berries",
+                "2 chopped Bananas",
+                "1 cup Diced mango",
+                "1 tbsp Honey",
+                "1 tsp Lime juice"
+            ],
+            "instructions": "1. Wash and chop all the fruits into bite-sized pieces. 2. Place all the fruits in a large mixing bowl. 3. Drizzle honey and lime juice over the top. 4. Toss gently to coat the fruit without mashing. 5. Serve immediately or chill in the fridge.",
+            "link": "https://www.youtube.com/embed/xVlaRBIdB4A?si=-pztW9gETdbQiErA"
+        },
+        {
+            "id": "7",
+            "img": "garlicbread.jfif",
+            "title": "Garlic Bread",
+            "ingredients": [
+                "1 French Baguette (sliced)",
+                "4 tbsp Softened butter",
+                "3 cloves Garlic (minced)",
+                "1 cup Mozzarella cheese",
+                "1 tsp Dried oregano"
+            ],
+            "instructions": "1. Mix softened butter with minced garlic and oregano in a small bowl. 2. Spread the garlic butter generously over each bread slice. 3. Top the slices with a layer of shredded mozzarella cheese. 4. Toast in the oven or on a pan until the bread is crispy and cheese is bubbly. 5. Serve hot as a side with your favorite pasta.",
+            "link": "https://www.youtube.com/embed/GoO4aRgH84w?si=A4bCOVNI7RkV6SxE"
+        },
+        {
+            "id": "8",
+            "img": "hot dog.jpg",
+            "title": "Hot Dog",
+            "ingredients": [
+                "4 Hot dog sausages",
+                "4 Hot dog buns",
+                "2 tbsp Mustard sauce",
+                "2 tbsp Ketchup",
+                "1 small Onion (finely chopped)"
+            ],
+            "instructions": "1. Boil or grill the sausages until they are heated through and slightly browned. 2. Slice the buns and lightly toast them on a pan with a little butter. 3. Place the cooked sausage inside each toasted bun. 4. Drizzle mustard and ketchup over the sausage in a zigzag pattern. 5. Sprinkle finely chopped onions on top for a crunchy finish.",
+            "link": "https://www.youtube.com/embed/H_xRAwF-XhE?si=MkJ5QgqAFJ-usrBs"
+        },
+        {
+            "id": "9",
+            "img": "icecream.jpg",
+            "title": "Ice Cream",
+            "ingredients": [
+                "2 cups Heavy whipping cream",
+                "1 cup Condensed milk",
+                "1 tbsp Vanilla extract",
+                "1/2 cup Chocolate chips (optional)",
+                "A pinch of Salt"
+            ],
+            "instructions": "1. Whip the heavy cream in a large bowl until stiff peaks form. 2. Gently fold in the condensed milk and vanilla extract using a spatula. 3. Add a pinch of salt and chocolate chips if you like. 4. Pour the mixture into a container and smooth the top. 5. Freeze for at least 6 hours or until completely firm before serving.",
+            "link": "https://www.youtube.com/embed/DuDbvnM2KCE?si=raSNLW-zCuqn69h1"
+        },
+        {
+            "id": "10",
+            "img": "jalebi.jpg",
+            "title": "Jalebi",
+            "ingredients": [
+                "1 cup All-purpose flour",
+                "2 tbsp Gram flour (Besan)",
+                "1/2 cup Thick yogurt",
+                "1 cup Sugar (for syrup)",
+                "Oil or Ghee for frying"
+            ],
+            "instructions": "1. Mix flour, gram flour, and yogurt into a thick batter and ferment for 12 hours. 2. Prepare a sticky sugar syrup with water and a hint of cardamom. 3. Pour the batter into a squeeze bottle or cloth with a small hole. 4. Fry in circular motions in medium-hot oil until golden and crispy. 5. Immediately soak the hot jalebis in the warm sugar syrup for 2 minutes.",
+            "link": "https://www.youtube.com/embed/U7GJ-d7uQss?si=rEb70tegRkTsJWF_"
+        },
+        {
+            "id": "11",
+            "img": "kulcha.jfif",
+            "title": "Kulcha",
+            "ingredients": [
+                "2 cups All-purpose flour (Maida)",
+                "1/2 cup Yogurt",
+                "1 tsp Baking powder",
+                "2 tbsp Butter or Ghee",
+                "1 tsp Nigella seeds (Kalonji)"
+            ],
+            "instructions": "1. Mix flour, yogurt, baking powder, and a little water to form a soft, smooth dough. 2. Cover the dough and let it rest for at least 1 hour in a warm place. 3. Divide into small balls and roll them out into thick oval or round shapes. 4. Sprinkle nigella seeds on top and cook on a hot pan until bubbles appear. 5. Flip and cook the other side, then brush with butter before serving hot.",
+            "link": "https://www.youtube.com/embed/xD0VtZi1nlc?si=YZvwi1BAI0ax8m9x"
+        },
+        {
+            "id": "12",
+            "img": "lahori chargha.jpg",
+            "title": "Lahori Chargha",
+              "ingredients": [
+                "1 Whole chicken (1.5 kg)",
+                "4 tbsp Butter (softened)",
+                "3 cloves Garlic (minced)",
+                "1 tbsp Dried rosemary",
+                "1 Lemon (halved)"
+            ],
+            "instructions": "1. Pat the chicken dry and rub the garlic-herb butter all over the skin. 2. Stuff the lemon halves inside the cavity for extra moisture and flavor. 3. Place the chicken in a roasting pan and bake at 200°C for 1 hour. 4. Baste the chicken with its own juices halfway through the cooking process. 5. Let it rest for 10 minutes before carving to keep the meat juicy.",
+            "link": "https://www.youtube.com/embed/VcOhYxLxwa0?si=09w-rh9iZcLkeKUZ"
+
+        },
+        {
+            "id": "13",
+            "img": "margeritapizza.jpg",
+            "title": "Margherita Pizza",
+            "ingredients": [
+                "1 Pizza dough ball",
+                "1/2 cup Tomato sauce",
+                "1 cup Fresh mozzarella",
+                "Fresh Basil leaves",
+                "1 tbsp Olive oil"
+            ],
+            "instructions": "1. Preheat your oven to its highest setting for at least 20 minutes. 2. Roll out the pizza dough on a floured surface into a thin circle. 3. Spread a thin layer of tomato sauce over the dough, leaving the edges bare. 4. Top with torn pieces of mozzarella and a drizzle of olive oil. 5. Bake until the crust is charred and cheese is bubbly, then garnish with fresh basil.",
+            "link": "https://www.youtube.com/embed/qQrZFAIc3XM?si=hiOhyve3GVLA_lK3"
+        },
+        {
+            "id": "14",
+            "img": "nuggets.jfif",
+            "title": "Nuggets",
+            "ingredients": [
+                "500g Chicken breast (minced)",
+                "1 cup Breadcrumbs",
+                "2 Eggs (beaten)",
+                "1/2 cup All-purpose flour",
+                "1 tsp Garlic powder"
+            ],
+            "instructions": "1. Season the minced chicken with garlic powder, salt, and pepper, then shape into small nuggets. 2. Coat each nugget in flour, then dip into the beaten eggs. 3. Roll the nuggets in breadcrumbs until they are fully and evenly coated. 4. Fry in hot oil over medium heat until they turn golden brown and crispy. 5. Drain on paper towels and serve hot with your favorite dipping sauce.",
+            "link": "https://www.youtube.com/embed/xCS7LAUsa1E?si=1f6R8ilYOi_Hd5Lq"
+        },
+        {
+            "id": "15",
+            "img": "onion rings.jpg",
+            "title": "Onion Rings",
+            "ingredients": [
+                "2 Large onions (sliced into rings)",
+                "1 cup All-purpose flour",
+                "1 cup Breadcrumbs",
+                "1/2 cup Milk",
+                "1 Egg (beaten)"
+            ],
+            "instructions": "1. Separate the onion slices into individual rings and set aside. 2. Coat each ring in flour, then dip into the mixture of beaten egg and milk. 3. Toss the wet rings into breadcrumbs until they are fully and evenly coated. 4. Deep fry in hot oil until they become golden brown and very crunchy. 5. Remove from oil, drain on paper towels, and season with salt while hot.",
+            "link": "https://www.youtube.com/embed/_gWreCzu_g4?si=WNNrco-h5hozSDJs"
+        },
+        {
+            "id": "16",
+            "img": "paneerhandi.jpg",
+            "title": "Paneer Reshmi Handi",
+            "ingredients": [
+                "250g Paneer cubes",
+                "1/2 cup Fresh cream",
+                "1/4 cup Cashew paste",
+                "2 Green chilies (slit)",
+                "1 tsp White pepper powder"
+            ],
+            "instructions": "1. Sauté cashew paste and green chilies in a little oil until fragrant. 2. Add white pepper powder and salt according to your taste. 3. Stir in the fresh cream and simmer on low heat until the sauce thickens. 4. Gently add paneer cubes and coat them thoroughly with the creamy sauce. 5. Garnish with ginger juliennes and serve hot with kulcha or naan.",
+            "link": "https://www.youtube.com/embed/Lmz1qDpI9RM?si=fdZD-ub0E1Jo6yzu"
+        },
+        {
+            "id": "17",
+            "img": "qormaimg.jfif",
+            "title": "Qorma",
+            "ingredients": [
+                "500g Chicken pieces",
+                "2 Large onions (fried and crushed)",
+                "1 cup Yogurt (whisked)",
+                "2 tbsp Qorma masala",
+                "1/2 cup Oil or Ghee"
+            ],
+            "instructions": "1. Heat oil and sauté chicken until it changes color to light golden. 2. Stir in the qorma masala and whisked yogurt, cooking on medium heat. 3. Add the crushed fried onions and a little water for the gravy. 4. Cover and simmer on low heat until the chicken is tender and oil separates. 5. Garnish with ginger slices and serve hot with naan or sheermal.",
+            "link": "https://www.youtube.com/embed/9jOH3TEB-NI?si=LkVEyz1YtHR-zf5k"
+        },
+        {
+            "id": "18",
+            "img": "roast4.webp",
+            "title": "Roast Chicken",
+            "ingredients": [
+                "1 Whole chicken (1.5 kg)",
+                "4 tbsp Butter (softened)",
+                "3 cloves Garlic (minced)",
+                "1 tbsp Dried rosemary",
+                "1 Lemon (halved)"
+            ],
+            "instructions": "1. Pat the chicken dry and rub the garlic-herb butter all over the skin. 2. Stuff the lemon halves inside the cavity for extra moisture and flavor. 3. Place the chicken in a roasting pan and bake at 200°C for 1 hour. 4. Baste the chicken with its own juices halfway through the cooking process. 5. Let it rest for 10 minutes before carving to keep the meat juicy.",
+            "link": "https://www.youtube.com/embed/VcOhYxLxwa0?si=09w-rh9iZcLkeKUZ"
+        },
+        {
+            "id": "19",
+            "img": "seekhkabaab2.jpg",
+            "title": "Seekh Kabab",
+            "ingredients": [
+                "500g Beef or Chicken mince",
+                "1 Large onion (chopped & squeezed)",
+                "2 tbsp Ginger garlic paste",
+                "1 tsp Garam masala powder",
+                "2 tbsp Fresh coriander (chopped)"
+            ],
+            "instructions": "1. Mix the mince with ginger garlic paste, onions, spices, and fresh coriander. 2. Marinate the mixture for at least 2 hours to let the flavors develop. 3. Shape the mince into long cylinders onto metal or wooden skewers. 4. Grill over charcoal or pan-fry with little oil until fully cooked and charred. 5. Serve hot with mint chutney, fresh salad, and naan.",
+            "link": "https://www.youtube.com/embed/ov13Yr3MLCQ?si=0RpTSziszBeANUw7"
+        },
+        {
+            "id": "20",
+            "img": "tacos.jfif",
+            "title": "Tacos",
+            "ingredients": [
+                "4 Taco shells (hard or soft)",
+                "250g Ground beef (cooked)",
+                "1/2 cup Shredded lettuce",
+                "1/4 cup Diced tomatoes",
+                "1/2 cup Shredded cheddar cheese"
+            ],
+            "instructions": "1. Season the ground beef with taco spices and cook until fully browned. 2. Warm the taco shells in the oven or on a pan for a minute. 3. Fill each shell with a generous portion of the seasoned cooked beef. 4. Layer the shredded lettuce, diced tomatoes, and cheese on top of the beef. 5. Serve immediately with a side of salsa or sour cream if desired.",
+            "link": "https://www.youtube.com/embed/ALeF0GUCSSk?si=My8NmARJlH-Gk0sm"
+        },
+        {
+            "id": "21",
+            "img": "cake.jpg",
+            "title": "Upside Down Cake",
+            "ingredients": [
+                "1 cup All-purpose flour",
+                "1/2 cup Butter (melted)",
+                "1 cup Brown sugar",
+                "1 can Pineapple slices",
+                "2 Eggs"
+            ],
+            "instructions": "1. Spread melted butter and brown sugar evenly at the bottom of a cake pan. 2. Arrange pineapple slices on top of the sugar layer in a neat pattern. 3. Mix flour, eggs, and remaining ingredients to create a smooth cake batter. 4. Pour the batter over the pineapples and bake at 180°C for 35 minutes. 5. Let it cool for 10 minutes, then carefully flip the pan onto a plate.",
+            "link": "https://www.youtube.com/embed/ywaFfCIWw5w?si=oYQ90WYuluCuuaRy"
+        },
+        {
+            "id": "23",
+            "img": "waffles2.jpg",
+            "title": "Waffles",
+            "ingredients": [
+                "2 cups All-purpose flour",
+                "2 Eggs (beaten)",
+                "1.5 cups Warm milk",
+                "1/2 cup Melted butter",
+                "1 tbsp Sugar"
+            ],
+            "instructions": "1. Whisk the eggs, warm milk, and melted butter together in a large bowl. 2. Gradually stir in the flour and sugar until the batter is smooth. 3. Preheat your waffle iron and lightly grease it with oil or butter. 4. Pour the batter into the hot iron and cook until golden brown and crisp. 5. Serve warm with maple syrup, honey, or fresh berries on top.",
+            "link": "https://www.youtube.com/embed/fF1x6zRJ3nk?si=no6I3e5DPuSjsyRH"
+        },
+        {
+            "id": "24",
+            "img": "deluxeclubsand.jpg",
+            "title": "Deluxe Club Sandwich",
+            "ingredients": [
+                "3 Slices of bread (toasted)",
+                "1 Grilled chicken breast (sliced)",
+                "1 Fried egg",
+                "2 tbsp Mayonnaise",
+                "1 slice Cheddar cheese"
+            ],
+            "instructions": "1. Spread mayonnaise on all three toasted bread slices. 2. Place grilled chicken and lettuce on the first slice, then cover with the second slice. 3. On the second layer, add the fried egg, cheese slice, and tomato. 4. Top it off with the third bread slice and press down gently. 5. Secure with toothpicks, cut into triangles, and serve with fries.",
+            "link": "https://www.youtube.com/embed/vxGc_WqvP2g?si=kCWa-_TASJ9LiMCZ"
+        },
+        {
+            "id": "25",
+            "img": "yakisoba.jpg",
+            "title": "Yakisoba",
+            "ingredients": [
+                "200g Yakisoba noodles (or Ramen)",
+                "1/2 cup Cabbage (shredded)",
+                "1/4 cup Yakisoba sauce",
+                "100g Sliced chicken or beef",
+                "1/2 Onion (sliced)"
+            ],
+            "instructions": "1. Stir-fry the meat and onions in a large pan until the meat is fully cooked. 2. Add the shredded cabbage and cook until it starts to wilt slightly. 3. Rinse the noodles under warm water to loosen them, then add to the pan. 4. Pour the yakisoba sauce over everything and toss well on high heat. 5. Cook for another 2 minutes until the sauce coats everything evenly and serve hot.",
+            "link": "https://www.youtube.com/embed/4CI8SPsU5LQ?si=mHL-tdcnR_ly0Ekm"
+        },
+        {
+            "id": "26",
+            "img": "zinger2.jpg",
+            "title": "Zinger Burger",
+            "ingredients": [
+                "2 Chicken breast fillets",
+                "1 cup All-purpose flour (Maida)",
+                "1/2 cup Cornflakes (crushed)",
+                "1/2 cup Buttermilk",
+                "2 Burger buns"
+            ],
+            "instructions": "1. Marinate chicken fillets in buttermilk and hot spices for at least 4 hours. 2. Dip the marinated chicken in flour, then in cold water, and again in flour for extra flakes. 3. Press the crushed cornflakes onto the fillets to ensure a super crunchy exterior. 4. Deep fry the fillets in hot oil until they are golden brown and fully cooked inside. 5. Assemble the burger with mayo, lettuce, and the crispy fillet inside toasted buns.",
+            "link": "https://www.youtube.com/embed/hoM7Rs5Hrac?si=O3vc3oxfJZikFL7D"
+        }
+    ],
+    "drinksdetails": [
+        {
+            "id": "1",
+            "title": "Apple Cider Punch",
+            "img": "applenew2.jpg",
+            "ingredients": [
+                "2 cups Apple juice",
+                "1/2 cup Orange juice",
+                "1 tbsp Lemon juice",
+                "1 Cinnamon stick",
+                "Sliced apples for garnish"
+            ],
+            "instructions": "1. Mix apple, orange, and lemon juices in a large pitcher or pot. 2. Add the cinnamon stick and let it sit for 30 minutes to infuse the flavor. 3. If serving warm, heat on low flame for 5 minutes; otherwise, keep chilled. 4. Pour into glasses filled with ice cubes. 5. Garnish with fresh apple slices and a pinch of cinnamon powder.",
+            "link": "https://www.youtube.com/embed/o19eviXYQAg"
+        },
+        {
+            "id": "2",
+            "title": "Banana Strawberry Shake",
+            "img": "banana.jfif",
+            "ingredients": [
+                "1 Ripe banana",
+                "5-6 Fresh strawberries",
+                "1 cup Cold milk",
+                "1 tbsp Honey",
+                "1/2 cup Ice cubes"
+            ],
+            "instructions": "1. Peel the banana and remove the stems from the strawberries. 2. Put the fruits, cold milk, and honey into a blender. 3. Add ice cubes to get a thick, chilled consistency. 4. Blend on high speed for 1 minute until the mixture is completely smooth. 5. Pour into a tall glass and serve with a straw.",
+            "link": "https://www.youtube.com/embed/jfpf6sg0-pI?si=6vLVa-v6Gufn9foe"
+        },
+        {
+            "id": "3",
+            "title": "Chocolate Cold Coffee",
+            "img": "cooffee.jfif",
+            "ingredients": [
+                "1 cup Chilled milk",
+                "1 tbsp Instant coffee",
+                "2 tbsp Chocolate syrup",
+                "1 scoop Chocolate ice cream",
+                "1 tbsp Sugar"
+            ],
+            "instructions": "1. Blend the chilled milk, instant coffee, and sugar together for 30 seconds. 2. Add the chocolate syrup and a scoop of chocolate ice cream to the blender. 3. Blend again on high speed until the drink becomes thick and frothy. 4. Drizzle some extra chocolate syrup on the inner sides of your serving glass. 5. Pour the coffee into the glass and top it with crushed ice or chocolate shavings.",
+            "link": "https://www.youtube.com/embed/xA_-m4EMjvs?si=-7lBkCxxTgurt56U"
+        },
+        {
+            "id": "4",
+            "title": "Dragon Fruit Mojito",
+            "img": "dragon.jpg",
+            "ingredients": [
+                "1/2 cup Dragon fruit (cubed)",
+                "10 Fresh mint leaves",
+                "1 tbsp Lime juice",
+                "1 cup Chilled Soda water",
+                "2 tbsp Sugar syrup"
+            ],
+            "instructions": "1. Muddle the dragon fruit cubes and mint leaves together at the bottom of a glass. 2. Add the lime juice and sugar syrup, stirring well to combine the flavors. 3. Fill the glass to the brim with crushed ice for that extra chilled effect. 4. Slowly pour the chilled soda water over the ice and fruit mixture. 5. Stir gently with a long spoon and watch the drink turn a beautiful vibrant pink.",
+            "link": "https://www.youtube.com/embed/qRf-JMdmlXQ?si=SPf2vy5WS4p0AvjM"
+        },
+        {
+            "id": "5",
+            "title": "Ginger Lemonade",
+            "img": "ginger.jpg",
+            "ingredients": [
+                "1 tbsp Ginger juice",
+                "2 tbsp Lemon juice",
+                "3 tbsp Sugar or Honey",
+                "1 cup Chilled water",
+                "Fresh mint & Ice cubes"
+            ],
+            "instructions": "1. Extract fresh ginger juice by grating ginger and squeezing it through a cloth. 2. In a glass, mix the ginger juice, lemon juice, and sugar until dissolved. 3. Add plenty of ice cubes to the glass to ensure it is ice-cold. 4. Pour in the chilled water and stir vigorously for a few seconds. 5. Garnish with a lemon slice and mint leaves to enhance the aroma.",
+            "link": "https://www.youtube.com/embed/EWorY8Qdg4E?si=pGb05ouYdKtCkuYO"
+        },
+        {
+            "id": "6",
+            "title": "Iced Peach Tea",
+            "img": "icedpeach.jpg",
+            "ingredients": [
+                "2 Tea bags (Black tea)",
+                "1/2 cup Peach juice",
+                "1 tbsp Lemon juice",
+                "2 tbsp Sugar",
+                "Fresh peach slices"
+            ],
+            "instructions": "1. Brew the tea bags in one cup of boiling water for about 3-5 minutes. 2. Remove tea bags and stir in sugar while the water is still warm. 3. Let the tea cool down to room temperature, then chill it in the fridge. 4. Mix the chilled tea with peach juice and lemon juice in a large glass. 5. Fill with lots of ice cubes, add peach slices, and serve ice-cold.",
+            "link": "https://www.youtube.com/embed/vsPNL5qCltM?si=AB6fYPGj_3Q99slw"
+        },
+        {
+            "id": "7",
+            "title": "Jolly Rancher Slush",
+            "img": "jolly3.jpg",
+            "ingredients": [
+                "10-12 Jolly Rancher candies",
+                "1 cup Sparkling water",
+                "2 cups Crushed ice",
+                "1 tbsp Sugar syrup",
+                "1 drop Food coloring (optional)"
+            ],
+            "instructions": "1. Dissolve the candies in a small amount of warm water or grind them into a fine powder. 2. Place the crushed ice and the candy mixture into a high-speed blender. 3. Add the sparkling water and sugar syrup to balance the tartness of the candies. 4. Blend on high speed until the texture is like a thick, frozen snow cone. 5. Pour into a chilled glass and serve immediately with a thick straw.",
+            "link": "https://www.youtube.com/embed/HJkF0zJ1iDQ?si=et4qEDoW7eKTda5q"
+        },
+        {
+            "id": "8",
+            "title": "Pina Colada",
+            "img": "pina.webp",
+            "ingredients": [
+                "1 cup Pineapple juice",
+                "1/2 cup Coconut milk or cream",
+                "2 tbsp Sugar syrup",
+                "1 cup Crushed ice",
+                "Pineapple wedge for garnish"
+            ],
+            "instructions": "1. Pour the pineapple juice and coconut milk into a high-speed blender. 2. Add the sugar syrup and plenty of crushed ice to the mix. 3. Blend on high until the texture is thick, creamy, and completely smooth. 4. Taste and adjust sweetness by adding more syrup if needed. 5. Pour into a tall hurricane glass and garnish with a fresh pineapple wedge on the rim.",
+            "link": "https://www.youtube.com/embed/S9s3m6gSppw?si=F-uymcDaTII_x-9D"
+        },
+        {
+            "id": "9",
+            "title": "Quince & Lime Cooler",
+            "img": "cucumber.jpg",
+            "ingredients": [
+                "1/2 cup Quince syrup",
+                "2 tbsp Fresh lime juice",
+                "1 cup Sparkling water",
+                "3-4 Ice cubes",
+                "Lime slices for garnish"
+            ],
+            "instructions": "1. Pour the quince syrup into the bottom of a tall serving glass. 2. Add the fresh lime juice and stir gently to combine the sweet and sour notes. 3. Fill the glass with ice cubes to keep the drink chilled for a long time. 4. Slowly pour in the sparkling water to maintain the fizz and create bubbles. 5. Garnish with a thin slice of lime on the rim and serve immediately.",
+            "link": "https://www.youtube.com/embed/PIM2c_nryRY?si=5yVnaEu9wbqo2j0Q"
+        },
+        {
+            "id": "10",
+            "title": "Sattu Refreshment",
+            "img": "sattu4.webp",
+            "ingredients": [
+                "3 tbsp Roasted barley flour (Sattu)",
+                "1 cup Chilled water",
+                "2 tbsp Jaggery (Shakar) or Sugar",
+                "1 tbsp Lemon juice",
+                "A pinch of Black salt"
+            ],
+            "instructions": "1. Take a large glass and add the roasted barley flour (sattu) and jaggery. 2. Pour a little bit of water first and mix it into a smooth paste to avoid lumps. 3. Add the remaining chilled water and stir vigorously until the jaggery is dissolved. 4. Mix in the lemon juice and a pinch of black salt for that classic tangy taste. 5. Add ice cubes and serve immediately; it’s the best natural energy drink for hot days.",
+            "link": "https://www.youtube.com/embed/Lceeq2LlPsg?si=uo2wcTPWQh6fde6P"
+        },
+        {
+            "id": "11",
+            "title": "Nutella Blast Shake",
+            "img": "nutella.jfif",
+            "ingredients": [
+                "2 tbsp Nutella",
+                "1 cup Full cream milk",
+                "1 scoop Vanilla ice cream",
+                "1/2 cup Ice cubes",
+                "Crushed hazelnuts for garnish"
+            ],
+            "instructions": "1. Put the Nutella and a little bit of warm milk in the blender first to loosen it up. 2. Add the rest of the cold milk and a big scoop of vanilla ice cream. 3. Throw in the ice cubes to make it thick and frosty. 4. Blend on high speed until the Nutella is perfectly incorporated and the shake is frothy. 5. Pour into a glass and sprinkle crushed hazelnuts or chocolate chips on top.",
+            "link": "https://www.youtube.com/embed/dni5gh4ZMNs?si=poYd6NvzFIyRkbhe"
+        },
+        {
+            "id": "12",
+            "title": "Mango Thick Shake",
+            "img": "mango3.jpg",
+            "ingredients": [
+                "1 large Ripe Mango (cubed)",
+                "1 cup Chilled full-fat milk",
+                "2 tbsp Sugar or Honey",
+                "1 scoop Vanilla ice cream (optional)",
+                "4-5 Ice cubes"
+            ],
+            "instructions": "1. Peel the mango and cut it into small cubes, discarding the stone. 2. Put the mango cubes, chilled milk, and sugar into a blender. 3. Add a scoop of vanilla ice cream to make it extra creamy and thick. 4. Blend on high speed until the mixture is smooth and there are no fruit chunks left. 5. Pour into a tall glass, add ice cubes, and top with some small mango chunks for garnish.",
+            "link": "https://www.youtube.com/embed/uGuClgBwHCY?si=QgjKlDFT55ddEu0g"
+        },
+        {
+            "id": "13",
+            "title": "Creamy Chocolate Brownie Shake",
+            "img": "browny.png",
+            "ingredients": [
+                "1 Fresh Chocolate Brownie (crumbled)",
+                "1.5 cups Chilled milk",
+                "1 tbsp Cocoa powder or Chocolate syrup",
+                "2 scoops Chocolate ice cream",
+                "1 tsp Sugar (optional)"
+            ],
+            "instructions": "1. Take a blender and add the crumbled chocolate brownie pieces. 2. Pour in the chilled milk and add cocoa powder for an intense chocolate hit. 3. Add the chocolate ice cream scoops to give it a thick, velvety texture. 4. Blend everything on high speed for 30-40 seconds until perfectly smooth. 5. Take a tall glass, drizzle some chocolate syrup on the inside walls, pour the shake, and enjoy your decadent treat!",
+            "link": "https://www.youtube.com/embed/3zf4cIm4m6g?si=1vpR04JEOWV848-i"
+        },
+        {
+            "id": "14",
+            "title": "Blueberry Iced Lemonade",
+            "img": "blueberry.jpg",
+            "ingredients": [
+                "1/2 cup Fresh or frozen Blueberries",
+                "2 tbsp Fresh Lemon juice",
+                "2 tbsp Sugar or Maple syrup",
+                "1 cup Chilled water or Club soda",
+                "Fresh Mint leaves (for garnish)"
+            ],
+            "instructions": "1. In a small bowl, mash the blueberries with sugar until they release their juices. 2. Strain the blueberry mixture into a glass to remove the skins (optional). 3. Add lemon juice and chilled water (or soda) to the blueberry syrup. 4. Stir well until the sugar is completely dissolved. 5. Fill the glass with crushed ice, garnish with mint leaves and a few whole blueberries, and serve chilled.",
+            "link": "https://www.youtube.com/embed/fOp8QNIp16U?si=Y15NMfft7vLbn01A"
+        },
+        {
+            "id": "15",
+            "title": "Oreo Cheesecake Shake",
+            "img": "oreo.webp",
+            "ingredients": [
+                "4-5 Oreo cookies",
+                "2 tbsp Cream cheese",
+                "1 cup Chilled milk",
+                "2 scoops Vanilla ice cream",
+                "1 tbsp Chocolate chips"
+            ],
+            "instructions": "1. Crush the Oreo cookies into small bits. 2. In a blender, combine the cream cheese, vanilla ice cream, and chilled milk. 3. Add most of the crushed Oreos (save some for garnish) and chocolate chips. 4. Blend until the mixture is thick and well combined. 5. Pour into a glass, top with whipped cream and the remaining Oreo crumbs for that perfect cheesecake look.",
+            "link": "https://www.youtube.com/embed/SOWeC3Z3xZw?si=oJ0HEDc1_E2bLZj0"
+        },
+        {
+            "id": "16",
+            "title": "Strawberry Pina Colada",
+            "img": "strawberry2.jpg",
+            "ingredients": [
+                "1 cup Frozen strawberries",
+                "1/2 cup Pineapple juice",
+                "1/4 cup Coconut milk or cream",
+                "1 tbsp Sugar or Honey",
+                "Fresh strawberry (for garnish)"
+            ],
+            "instructions": "1. Put the frozen strawberries and pineapple juice into a blender. 2. Pour in the coconut milk to give it that tropical, creamy taste. 3. Add sugar and ice cubes. 4. Blend on high power until the texture is slushy and smooth. 5. Pour into a fancy glass, garnish with a fresh strawberry on the rim, and enjoy your tropical drink!",
+            "link": "https://www.youtube.com/embed/pnC2mz058HQ?si=oJFEoNkDxmbDHx6E"
+        },
+        {
+            "id": "18",
+            "title": "Peach & Basil Sparkling Tea",
+            "img": "peachtea.jfif",
+            "ingredients": [
+                "1 cup Brewed black tea (chilled)",
+                "2 ripe Peaches (sliced)",
+                "3-4 Fresh Basil leaves",
+                "1 cup Sparkling water or Club soda",
+                "2 tbsp Honey or Agave syrup"
+            ],
+            "instructions": "1. Muddle the peach slices and basil leaves at the bottom of a pitcher to release their flavors. 2. Pour in the chilled black tea and honey, then stir well. 3. Fill your serving glasses with ice cubes and add a few fresh peach slices. 4. Pour the tea mixture halfway and top it up with sparkling water for that fizz. 5. Garnish with a fresh basil leaf on top and serve immediately.",
+            "link": "https://www.youtube.com/embed/tH3g4Do6MGs?si=Fhyd4bjaKlBZwlCr"
+        },
+        {
+            "id": "21",
+            "title": "Kashmiri Pink Tea",
+            "img": "pinktea.jpg",
+            "ingredients": [
+                "2 tbsp Kashmiri Tea leaves",
+                "3 cups Water",
+                "2 cups Full-fat milk",
+                "2-3 Cardamoms (Ilaichi)",
+                "1 small piece Cinnamon (Darchini)"
+            ],
+            "instructions": "1. Boil tea leaves with cardamoms and cinnamon in water until it reduces to half. 2. Add ice-cold water and whisk vigorously to bring out the natural pink color. 3. In a separate pan, boil milk and add the brewed tea kehwa to it until it turns a beautiful pink. 4. Add sugar or salt according to your taste. 5. Pour into a cup and garnish generously with crushed pistachios and almonds for that authentic traditional look.",
+            "link": "https://www.youtube.com/embed/bbtDwHk-yPg?si=wSpYiGn_u_w7pt5j"
+        }
+    ]
+}
